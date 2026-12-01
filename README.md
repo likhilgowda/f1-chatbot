@@ -45,7 +45,7 @@ f1-knowledge-chatbot/
     logo.jpg             # Project banner logo
     system-flow.jpg      # System flow architecture diagram
   vercel.json            # Vercel Services config (app + frontend)
-  .python-version        # Pins Python 3.11 for deployment
+  .python-version        # Pins Python 3.12 (Vercel default runtime)
   requirements.txt
   .env.example
   .gitignore
