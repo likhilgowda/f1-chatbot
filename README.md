@@ -1,8 +1,16 @@
+<p align="center">
+  <img src="docs/logo.jpg" alt="F1 Chatbot Logo" width="760" />
+</p>
+
 # F1 Knowledge Chatbot
 
 A ChatGPT-style Formula 1 Knowledge Chatbot built with **React + Vite + Tailwind CSS**, **FastAPI**, **FastF1**, and **Gemini API**. It answers strictly using **real FastF1 telemetry/timing data** and a curated **FIA Formula 1 knowledge base** (`backend/data/f1_knowledge.json`) — never guessing stats.
 
-## Architecture
+## System Flow & Architecture
+
+<p align="center">
+  <img src="docs/system-flow.jpg" alt="F1 Chatbot System Flow" width="820" />
+</p>
 
 1. **Step 1 — Classify & Fetch**:
    - **STATS**: Fetches real qualifying/race lap times, tire stints, pit stops, and lap-by-lap race control events from **FastF1** (cached locally in `data/cache`, or `/tmp/f1_cache` on Vercel).
@@ -15,8 +23,6 @@ A ChatGPT-style Formula 1 Knowledge Chatbot built with **React + Vite + Tailwind
 
 ```text
 f1-knowledge-chatbot/
-  api/
-    index.py             # Vercel Python serverless entrypoint
   backend/
     main.py              # FastAPI server & chat/stats/knowledge endpoints
     chat_engine.py       # Question classifier + 2-step RAG + LLM phrasing
@@ -35,7 +41,10 @@ f1-knowledge-chatbot/
         StatsChart.jsx
   data/
     cache/               # Local FastF1 cache (gitignored)
-  vercel.json            # Vercel build, SPA routing, and /api rewrites
+  docs/
+    logo.jpg             # Project banner logo
+    system-flow.jpg      # System flow architecture diagram
+  vercel.json            # Vercel Services config (app + frontend)
   .python-version        # Pins Python 3.11 for deployment
   requirements.txt
   .env.example
@@ -77,13 +86,16 @@ git push -u origin main
 ```
 *(`.env`, `data/cache/`, `data/chats.json`, `frontend/node_modules/`, and `frontend/dist/` are excluded via `.gitignore`.)*
 
-## Deploy to Vercel
+## Deploy to Vercel (Multi-Service Project)
 
 1. Push this repository to GitHub.
 2. Go to [vercel.com/new](https://vercel.com/new) and import the repository (keep Root Directory as `./`).
 3. Add Environment Variables in **Project Settings → Environment Variables**:
    - `GEMINI_API_KEY` = your Gemini API key
-4. Deploy! `vercel.json` builds `frontend/dist` and routes `/api/*` to `api/index.py`.
+4. Deploy! `vercel.json` configures two services:
+   - `app` (`root: "."`, `framework: "fastapi"`, `entrypoint: "backend/main.py"`) exposed at `/api/*`
+   - `frontend` (`root: "frontend"`, `framework: "vite"`) exposed at `/*`
+5. To test all services locally with Vercel routing, run `vercel dev`.
 
 > **Note on FastF1 Bundle Size (Optional Split Deploy):** `fastf1` depends on `pandas`, `numpy`, `scipy`, and `matplotlib`. If Vercel's serverless Python bundle exceeds the 250 MB limit on your plan, deploy the **backend** (`pip install -r requirements.txt` / `uvicorn backend.main:app --host 0.0.0.0 --port $PORT`) on Render or Railway, and set `VITE_API_URL=https://your-backend-url` in Vercel for the `frontend/` directory.
 
