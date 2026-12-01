@@ -1,0 +1,359 @@
+{
+  "metadata": {
+    "title": "Formula 1 Official Knowledge Base",
+    "sources": [
+      "F1 Sporting & Technical Regulations 2023-2024",
+      "FIA Formula One World Championship Records"
+    ],
+    "last_updated": "2024-12-01"
+  },
+  "rules": [
+    {
+      "id": "drs",
+      "topic": "DRS (Drag Reduction System)",
+      "keywords": ["drs", "drag reduction system", "rear wing", "flap", "1 second", "overtaking", "activation"],
+      "summary": "DRS is an adjustable rear-wing flap that reduces aerodynamic drag to help a chasing car overtake on designated straights.",
+      "details": [
+        "How it works: A hydraulic actuator opens the upper flap of the rear wing, reducing drag and increasing top speed by roughly 10-15 km/h.",
+        "Activation condition in Race: A driver must be within 1.0 second of the car ahead at the DRS detection point before a DRS zone.",
+        "Race start / restart rule: DRS is disabled on Lap 1 of a race or standing restart and after a Safety Car restart until 1 full racing lap has been completed (in 2024 rules, reduced from 2 laps to 1 lap; in 2023 it was 2 laps).",
+        "Wet weather rule: Race Control disables DRS whenever track conditions are too wet or spray compromises visibility.",
+        "Qualifying & Practice rule: Drivers may use DRS freely inside designated DRS zones whenever it is enabled by Race Control, regardless of the gap to any car ahead."
+      ]
+    },
+    {
+      "id": "safety_car",
+      "topic": "Safety Car (SC)",
+      "keywords": ["safety car", "sc", "bernd maylander", "neutralize", "yellow", "crash", "debris", "pack up"],
+      "summary": "The Safety Car is deployed when an on-track incident, heavy debris, or severe weather requires slowing and bunching up the entire field for safety.",
+      "details": [
+        "All drivers must slow down immediately, adhere to a strict delta time, and form a single-file queue behind the physical Safety Car.",
+        "No overtaking is permitted while the Safety Car is deployed (unless waved past by Race Control or a car ahead is clearly broken down/entering pits).",
+        "Lapped cars: Race Control may allow lapped cars between the Safety Car and the lead cars to unlap themselves before the restart.",
+        "Pit stops under SC: Pit lane remains open unless explicitly closed; pitting under Safety Car costs significantly less time relative to cars running at reduced SC pace.",
+        "Restart: When the Safety Car turns off its lights and enters the pit lane, the race leader controls the pace until crossing the Safety Car line / start-finish line where racing resumes."
+      ]
+    },
+    {
+      "id": "virtual_safety_car",
+      "topic": "Virtual Safety Car (VSC)",
+      "keywords": ["vsc", "virtual safety car", "delta", "neutralized", "slow down"],
+      "summary": "The Virtual Safety Car neutralizes the race without sending out the physical Safety Car by requiring every driver to stay above a minimum lap/sector delta time.",
+      "details": [
+        "Used for localized hazards where marshals need brief track access or a stopped car needs recovery without bunching up the field.",
+        "Drivers must reduce speed by roughly 30-40% and keep their steering wheel delta positive (slower than the FIA reference time) at every marshalling sector.",
+        "Gaps between cars remain roughly preserved, unlike a full Safety Car which eliminates gaps.",
+        "Pitting under VSC still saves significant pit-loss time compared to green-flag racing.",
+        "VSC ending: Race Control gives a 'VSC Ending' notice and green flags wave randomly within 10 to 15 seconds."
+      ]
+    },
+    {
+      "id": "red_flag",
+      "topic": "Red Flag",
+      "keywords": ["red flag", "suspended", "stopped", "session halted", "free pit stop", "tire change"],
+      "summary": "A Red Flag immediately suspends the session due to a major crash, blocked track, barrier damage, or extreme weather.",
+      "details": [
+        "All cars must slow down immediately and return slowly to the pit lane (or fast lane), with overtaking strictly prohibited.",
+        "During a Race Red Flag, teams are allowed to change tires and perform limited repairs on the cars in the pit lane (a 'free' tire change without losing track position).",
+        "In Qualifying, the session clock stops and resumes once the track is cleared.",
+        "Resumption is either via a standing start from the grid or a rolling start behind the Safety Car, determined by Race Control."
+      ]
+    },
+    {
+      "id": "yellow_flag",
+      "topic": "Yellow Flag (Single & Double Waved)",
+      "keywords": ["yellow flag", "double yellow", "hazard", "slow down", "no overtaking"],
+      "summary": "Yellow flags warn drivers of a hazard on or near the track and prohibit overtaking in that sector.",
+      "details": [
+        "Single Yellow Flag: Danger beside or partly on the track. Drivers must visibly reduce speed, not overtake, and be prepared to change direction.",
+        "Double Waved Yellow Flag: Serious hazard wholly or partly blocking the track, or marshals working on or near the track. Drivers must slow down significantly and be prepared to stop.",
+        "In Qualifying, setting a personal best or ignoring double yellows leads to lap time deletion and grid penalties."
+      ]
+    },
+    {
+      "id": "blue_flag",
+      "topic": "Blue Flag",
+      "keywords": ["blue flag", "lapping", "lapped car", "move aside", "penalty"],
+      "summary": "A Blue Flag warns a slower car that a faster car is about to lap it (or is on a flying lap in practice/qualifying) and must let it pass.",
+      "details": [
+        "In a Race, shown to a car about to be lapped when the leader approaches within roughly 1.2 seconds.",
+        "The lapped driver must allow the faster car past at the earliest safe opportunity. Ignoring three consecutive blue flags results in a time penalty (typically 5 seconds).",
+        "In Practice and Qualifying, a blue flag warns a driver on an out-lap or cool-down lap to stay off the racing line for an approaching car on a fast lap."
+      ]
+    },
+    {
+      "id": "track_limits",
+      "topic": "Track Limits",
+      "keywords": ["track limits", "white line", "lap deleted", "black and white flag", "four wheels", "5 second penalty"],
+      "summary": "The white lines define the track edges; a driver leaves the track if all four wheels completely cross the outer edge of the white line.",
+      "details": [
+        "In Practice & Qualifying: Any lap where a driver exceeds track limits is deleted immediately; if it occurs at the final corner, the next lap can also be deleted.",
+        "In a Race: Drivers receive strikes for exceeding track limits without gaining a lasting advantage. 3 strikes = Black and White warning flag; 4th strike = 5-second time penalty; 5th strike = 10-second penalty.",
+        "If a driver gains a lasting advantage off-track (e.g., completing an overtake off-track), they must give the position back or face a time penalty.",
+        "Circuits like Red Bull Ring (Austria) are famous for strict track limit enforcement in Turns 9 and 10."
+      ]
+    },
+    {
+      "id": "parc_ferme",
+      "topic": "Parc Ferme",
+      "keywords": ["parc ferme", "setup", "locked", "pit lane start", "qualifying"],
+      "summary": "Parc Ferme restricts teams from making major mechanical or aerodynamic setup changes once cars go out for Qualifying.",
+      "details": [
+        "Standard weekend: Parc Ferme begins when a car leaves the pit lane for the first time in Qualifying and lasts until the race start.",
+        "Teams may only adjust front wing angle, tire pressures, brake cooling ducts, and perform basic maintenance/safety checks.",
+        "Breaking Parc Ferme (e.g., changing suspension setup or replacing power unit parts with different spec) forces the driver to start the race from the pit lane.",
+        "Sprint weekends (2024 format): Parc Ferme reopens briefly between the Sprint race and main Grand Prix Qualifying so teams can adjust setups."
+      ]
+    },
+    {
+      "id": "cost_cap",
+      "topic": "Cost Cap (Financial Regulations)",
+      "keywords": ["cost cap", "budget cap", "135 million", "spending limit", "financial regulations"],
+      "summary": "The FIA Cost Cap limits how much teams can spend per season on car performance and race operations to promote competitive parity.",
+      "details": [
+        "Base cap is approximately $135 million USD per year (adjusted for inflation and extra races beyond 21 Grands Prix).",
+        "Exemptions include driver salaries, the top 3 highest-paid executives, marketing, hospitality, heritage programs, and power unit supply costs.",
+        "Penalties for breaching the cap include heavy fines, Constructor Championship point deductions, and reductions in wind tunnel / CFD aerodynamic testing time."
+      ]
+    }
+  ],
+  "formats": [
+    {
+      "id": "qualifying_format",
+      "topic": "Qualifying Format (Q1, Q2, Q3)",
+      "keywords": ["qualifying", "q1", "q2", "q3", "knockout", "pole position", "grid", "format"],
+      "summary": "Formula 1 Qualifying uses a three-stage knockout format over one hour to set the starting grid for the Grand Prix.",
+      "details": [
+        "Q1 (18 minutes): All 20 drivers set lap times. The slowest 5 drivers are eliminated and start P16-P20. Top 15 advance.",
+        "Q2 (15 minutes): Remaining 15 drivers compete. The slowest 5 drivers are eliminated and start P11-P15. Top 10 advance.",
+        "Q3 (12 minutes): Final top 10 shootout for Pole Position (P1) and positions P1-P10.",
+        "107% Rule: In Q1, any driver failing to set a time within 107% of the fastest Q1 lap may be disallowed from starting unless stewards grant permission.",
+        "Grid penalties (such as engine component changes or impeding) are applied after Qualifying to form the final starting grid."
+      ]
+    },
+    {
+      "id": "sprint_format",
+      "topic": "Sprint Weekend Format",
+      "keywords": ["sprint", "sprint shootout", "sprint qualifying", "sprint race", "100km", "weekend format"],
+      "summary": "Sprint weekends replace two practice sessions with a shorter 100 km Sprint race and its own qualifying session, awarding bonus championship points.",
+      "details": [
+        "2024 Sprint Weekend schedule: Friday = FP1 followed by Sprint Qualifying; Saturday = 100 km Sprint Race followed by Grand Prix Qualifying; Sunday = Main Grand Prix.",
+        "2023 Sprint Weekend schedule: Friday = FP1 + GP Qualifying; Saturday = Sprint Shootout + Sprint Race; Sunday = Main Grand Prix.",
+        "Sprint Qualifying / Shootout uses shortened knockout segments: SQ1 (12 min), SQ2 (10 min), SQ3 (8 min).",
+        "Sprint Race distance is roughly 100 km (about 30 minutes) with no mandatory pit stop.",
+        "Sprint Points: Top 8 finishers score points: 8-7-6-5-4-3-2-1."
+      ]
+    },
+    {
+      "id": "points_system",
+      "topic": "F1 Points System & Fastest Lap",
+      "keywords": ["points", "p1", "p2", "p3", "fastest lap", "scoring", "championship points", "how many points"],
+      "summary": "Points in a Formula 1 Grand Prix are awarded to the top 10 classified finishers, plus 1 bonus point for the fastest lap inside the top 10 (through 2024).",
+      "details": [
+        "Grand Prix Points (Top 10): P1 = 25, P2 = 18, P3 = 15, P4 = 12, P5 = 10, P6 = 8, P7 = 6, P8 = 4, P9 = 2, P10 = 1.",
+        "Fastest Lap Point (2019-2024 rules): 1 bonus point is awarded to the driver who sets the fastest legal lap of the race, provided they finish inside the top 10.",
+        "Sprint Race Points (Top 8): P1 = 8, P2 = 7, P3 = 6, P4 = 5, P5 = 4, P6 = 3, P7 = 2, P8 = 1.",
+        "If a race is shortened due to a Red Flag and cannot resume, reduced points are awarded on a sliding scale depending on the percentage of race distance completed (minimum 2 racing laps without SC/VSC)."
+      ],
+      "points_table": [
+        {"position": "P1", "gp_points": 25, "sprint_points": 8},
+        {"position": "P2", "gp_points": 18, "sprint_points": 7},
+        {"position": "P3", "gp_points": 15, "sprint_points": 6},
+        {"position": "P4", "gp_points": 12, "sprint_points": 5},
+        {"position": "P5", "gp_points": 10, "sprint_points": 4},
+        {"position": "P6", "gp_points": 8, "sprint_points": 3},
+        {"position": "P7", "gp_points": 6, "sprint_points": 2},
+        {"position": "P8", "gp_points": 4, "sprint_points": 1},
+        {"position": "P9", "gp_points": 2, "sprint_points": 0},
+        {"position": "P10", "gp_points": 1, "sprint_points": 0}
+      ]
+    }
+  ],
+  "tires": {
+    "topic": "Pirelli F1 Tire Compounds & Degradation",
+    "keywords": ["tire", "tyre", "tires", "tyres", "soft", "medium", "hard", "intermediate", "wet", "pirelli", "c1", "c2", "c3", "c4", "c5", "degradation", "compound", "color"],
+    "summary": "Pirelli supplies five slick dry compounds (C1 hardest to C5 softest) from which three are nominated per race as Hard, Medium, and Soft, plus Intermediate and Full Wet tires.",
+    "compounds": [
+      {
+        "name": "Soft",
+        "color": "Red",
+        "c_range": "Usually C3, C4, or C5 (C5 is softest overall)",
+        "characteristics": "Highest grip and fastest single-lap pace, warms up quickly, but suffers highest thermal degradation and shortest stint life."
+      },
+      {
+        "name": "Medium",
+        "color": "Yellow",
+        "c_range": "Usually C2, C3, or C4",
+        "characteristics": "Balanced grip and durability; ideal for race stints and Q2 tactical progression."
+      },
+      {
+        "name": "Hard",
+        "color": "White",
+        "c_range": "Usually C1, C2, or C3 (C1 is hardest overall)",
+        "characteristics": "Lowest peak grip and slower warm-up, but highest durability for long race stints."
+      },
+      {
+        "name": "Intermediate",
+        "color": "Green",
+        "c_range": "Treaded wet compound",
+        "characteristics": "Used on damp or drying tracks with light standing water; disperses roughly 30 liters of water per second at 300 km/h."
+      },
+      {
+        "name": "Full Wet",
+        "color": "Blue",
+        "c_range": "Deep-treaded heavy rain compound",
+        "characteristics": "Used in heavy rain and deep standing water; disperses roughly 85 liters of water per second at 300 km/h."
+      }
+    ],
+    "rules_and_degradation": [
+      "Mandatory two-compound rule: In a dry race, every driver must use at least two different slick compounds (e.g., Medium and Hard) unless the race is declared wet or they use Intermediates/Wets.",
+      "Thermal degradation: Overheating the tire surface causes blistering or graining and rapid grip drop-off.",
+      "Mechanical wear: High-energy lateral corners and abrasive asphalt physically wear down the rubber tread."
+    ]
+  },
+  "strategy_terms": [
+    {
+      "term": "Undercut",
+      "keywords": ["undercut", "pit early", "fresh tires", "strategy"],
+      "definition": "Pitting earlier than a rival ahead to fit fresh tires, set a very fast out-lap on new rubber, and jump ahead when the rival pits one or more laps later."
+    },
+    {
+      "term": "Overcut",
+      "keywords": ["overcut", "stay out", "clean air", "strategy"],
+      "definition": "Staying out on track longer than a rival who has pitted, using clean air and low fuel to set fast laps before pitting later and emerging ahead."
+    },
+    {
+      "term": "Box",
+      "keywords": ["box", "box box", "pit stop", "pit lane"],
+      "definition": "Radio instruction telling the driver to enter the pit lane at the end of the current lap (derived from 'Boxenstopp' / pit box)."
+    },
+    {
+      "term": "Pit Window",
+      "keywords": ["pit window", "optimal lap", "pit stop"],
+      "definition": "The optimal range of laps during a race when pitting yields the best total race time, avoiding traffic and managing tire degradation."
+    },
+    {
+      "term": "Out Lap",
+      "keywords": ["out lap", "outlap", "warm up"],
+      "definition": "The lap immediately after exiting the pit lane. Drivers push hard on an out-lap during an undercut, or carefully bring tires up to temperature."
+    },
+    {
+      "term": "In Lap",
+      "keywords": ["in lap", "inlap", "pit entry"],
+      "definition": "The lap on which a driver pushes to maximize pace before entering the pit lane at the end of that lap."
+    },
+    {
+      "term": "Stint",
+      "keywords": ["stint", "tire stint", "race stint"],
+      "definition": "A continuous run of laps on a single set of tires between the race start and a pit stop, or between two pit stops."
+    }
+  ],
+  "history": {
+    "champions_2010_2024": [
+      {"year": 2010, "driver": "Sebastian Vettel", "team": "Red Bull Racing", "points": 256},
+      {"year": 2011, "driver": "Sebastian Vettel", "team": "Red Bull Racing", "points": 392},
+      {"year": 2012, "driver": "Sebastian Vettel", "team": "Red Bull Racing", "points": 281},
+      {"year": 2013, "driver": "Sebastian Vettel", "team": "Red Bull Racing", "points": 397},
+      {"year": 2014, "driver": "Lewis Hamilton", "team": "Mercedes", "points": 384},
+      {"year": 2015, "driver": "Lewis Hamilton", "team": "Mercedes", "points": 381},
+      {"year": 2016, "driver": "Nico Rosberg", "team": "Mercedes", "points": 385},
+      {"year": 2017, "driver": "Lewis Hamilton", "team": "Mercedes", "points": 363},
+      {"year": 2018, "driver": "Lewis Hamilton", "team": "Mercedes", "points": 408},
+      {"year": 2019, "driver": "Lewis Hamilton", "team": "Mercedes", "points": 413},
+      {"year": 2020, "driver": "Lewis Hamilton", "team": "Mercedes", "points": 347},
+      {"year": 2021, "driver": "Max Verstappen", "team": "Red Bull Racing", "points": 395.5},
+      {"year": 2022, "driver": "Max Verstappen", "team": "Red Bull Racing", "points": 454},
+      {"year": 2023, "driver": "Max Verstappen", "team": "Red Bull Racing", "points": 575},
+      {"year": 2024, "driver": "Max Verstappen", "team": "Red Bull Racing", "points": 437}
+    ],
+    "top_teams": [
+      {
+        "name": "Red Bull Racing (Oracle Red Bull Racing)",
+        "base": "Milton Keynes, United Kingdom",
+        "team_principal": "Christian Horner",
+        "power_unit": "Honda RBPT",
+        "constructors_titles": 6
+      },
+      {
+        "name": "Mercedes (Mercedes-AMG Petronas F1 Team)",
+        "base": "Brackley, United Kingdom",
+        "team_principal": "Toto Wolff",
+        "power_unit": "Mercedes",
+        "constructors_titles": 8
+      },
+      {
+        "name": "Ferrari (Scuderia Ferrari)",
+        "base": "Maranello, Italy",
+        "team_principal": "Frederic Vasseur",
+        "power_unit": "Ferrari",
+        "constructors_titles": 16
+      },
+      {
+        "name": "McLaren (McLaren Formula 1 Team)",
+        "base": "Woking, United Kingdom",
+        "team_principal": "Andrea Stella",
+        "power_unit": "Mercedes",
+        "constructors_titles": 9
+      },
+      {
+        "name": "Aston Martin (Aston Martin Aramco F1 Team)",
+        "base": "Silverstone, United Kingdom",
+        "team_principal": "Mike Krack (2023-2024)",
+        "power_unit": "Mercedes",
+        "constructors_titles": 0
+      }
+    ]
+  },
+  "drivers_2023_2024": [
+    {"code": "VER", "name": "Max Verstappen", "number": 1, "team": "Red Bull Racing", "nationality": "Dutch", "championships": 4, "years": [2023, 2024], "notes": "World Champion in 2021, 2022, 2023, 2024."},
+    {"code": "PER", "name": "Sergio Perez", "number": 11, "team": "Red Bull Racing", "nationality": "Mexican", "championships": 0, "years": [2023, 2024], "notes": "Runner-up in 2023 Drivers Championship."},
+    {"code": "HAM", "name": "Lewis Hamilton", "number": 44, "team": "Mercedes", "nationality": "British", "championships": 7, "years": [2023, 2024], "notes": "Joint-record 7-time World Champion (2008, 2014, 2015, 2017, 2018, 2019, 2020); most wins and poles in F1 history."},
+    {"code": "RUS", "name": "George Russell", "number": 63, "team": "Mercedes", "nationality": "British", "championships": 0, "years": [2023, 2024], "notes": "Mercedes driver alongside Lewis Hamilton in 2023-2024."},
+    {"code": "LEC", "name": "Charles Leclerc", "number": 16, "team": "Ferrari", "nationality": "Monegasque", "championships": 0, "years": [2023, 2024], "notes": "Ferrari lead driver, 2024 Monaco and Monza GP winner."},
+    {"code": "SAI", "name": "Carlos Sainz", "number": 55, "team": "Ferrari", "nationality": "Spanish", "championships": 0, "years": [2023, 2024], "notes": "Winner of 2023 Singapore GP and 2024 Australian/Mexico City GP."},
+    {"code": "NOR", "name": "Lando Norris", "number": 4, "team": "McLaren", "nationality": "British", "championships": 0, "years": [2023, 2024], "notes": "McLaren driver; 2024 championship runner-up with 4 wins."},
+    {"code": "PIA", "name": "Oscar Piastri", "number": 81, "team": "McLaren", "nationality": "Australian", "championships": 0, "years": [2023, 2024], "notes": "2023 rookie; 2024 Hungarian and Azerbaijan GP winner."},
+    {"code": "ALO", "name": "Fernando Alonso", "number": 14, "team": "Aston Martin", "nationality": "Spanish", "championships": 2, "years": [2023, 2024], "notes": "Two-time World Champion (2005, 2006)."},
+    {"code": "STR", "name": "Lance Stroll", "number": 18, "team": "Aston Martin", "nationality": "Canadian", "championships": 0, "years": [2023, 2024], "notes": "Aston Martin driver."},
+    {"code": "GAS", "name": "Pierre Gasly", "number": 10, "team": "Alpine", "nationality": "French", "championships": 0, "years": [2023, 2024], "notes": "2020 Italian GP winner; Alpine driver."},
+    {"code": "OCO", "name": "Esteban Ocon", "number": 31, "team": "Alpine", "nationality": "French", "championships": 0, "years": [2023, 2024], "notes": "2021 Hungarian GP winner; Alpine driver."},
+    {"code": "ALB", "name": "Alexander Albon", "number": 23, "team": "Williams", "nationality": "Thai", "championships": 0, "years": [2023, 2024], "notes": "Williams lead driver."},
+    {"code": "SAR", "name": "Logan Sargeant", "number": 2, "team": "Williams", "nationality": "American", "championships": 0, "years": [2023, 2024], "notes": "Williams driver in 2023 and part of 2024."},
+    {"code": "COL", "name": "Franco Colapinto", "number": 43, "team": "Williams", "nationality": "Argentine", "championships": 0, "years": [2024], "notes": "Replaced Logan Sargeant at Williams from 2024 Italian GP."},
+    {"code": "TSU", "name": "Yuki Tsunoda", "number": 22, "team": "AlphaTauri / RB", "nationality": "Japanese", "championships": 0, "years": [2023, 2024], "notes": "Drove for AlphaTauri (2023) and Visa Cash App RB (2024)."},
+    {"code": "DEV", "name": "Nyck de Vries", "number": 21, "team": "AlphaTauri", "nationality": "Dutch", "championships": 0, "years": [2023], "notes": "Drove first 10 races of 2023 for AlphaTauri."},
+    {"code": "RIC", "name": "Daniel Ricciardo", "number": 3, "team": "AlphaTauri / RB", "nationality": "Australian", "championships": 0, "years": [2023, 2024], "notes": "8-time GP winner; drove for AlphaTauri/RB in 2023-2024."},
+    {"code": "LAW", "name": "Liam Lawson", "number": 30, "team": "AlphaTauri / RB", "nationality": "New Zealander", "championships": 0, "years": [2023, 2024], "notes": "Substitute in 2023 and finished 2024 season at RB."},
+    {"code": "BOT", "name": "Valtteri Bottas", "number": 77, "team": "Alfa Romeo / Kick Sauber", "nationality": "Finnish", "championships": 0, "years": [2023, 2024], "notes": "10-time GP winner; drove for Sauber in 2023-2024."},
+    {"code": "ZHO", "name": "Zhou Guanyu", "number": 24, "team": "Alfa Romeo / Kick Sauber", "nationality": "Chinese", "championships": 0, "years": [2023, 2024], "notes": "First Chinese full-time F1 driver."},
+    {"code": "MAG", "name": "Kevin Magnussen", "number": 20, "team": "Haas", "nationality": "Danish", "championships": 0, "years": [2023, 2024], "notes": "Haas driver."},
+    {"code": "HUL", "name": "Nico Hulkenberg", "number": 27, "team": "Haas", "nationality": "German", "championships": 0, "years": [2023, 2024], "notes": "Haas driver in 2023-2024."},
+    {"code": "BEA", "name": "Oliver Bearman", "number": 50, "team": "Ferrari / Haas", "nationality": "British", "championships": 0, "years": [2024], "notes": "Scored points on debut for Ferrari at 2024 Saudi Arabian GP and drove for Haas."}
+  ],
+  "tracks": [
+    {"round": 1, "name": "Bahrain International Circuit", "gp": "Bahrain Grand Prix", "location": "Sakhir, Bahrain", "length_km": 5.412, "turns": 15, "drs_zones": 3, "lap_record": "1:31.447 (Pedro de la Rosa, 2005)"},
+    {"round": 2, "name": "Jeddah Corniche Circuit", "gp": "Saudi Arabian Grand Prix", "location": "Jeddah, Saudi Arabia", "length_km": 6.174, "turns": 27, "drs_zones": 3, "lap_record": "1:30.734 (Lewis Hamilton, 2021)"},
+    {"round": 3, "name": "Albert Park Circuit", "gp": "Australian Grand Prix", "location": "Melbourne, Australia", "length_km": 5.278, "turns": 14, "drs_zones": 4, "lap_record": "1:19.813 (Charles Leclerc, 2024)"},
+    {"round": 4, "name": "Suzuka International Racing Course", "gp": "Japanese Grand Prix", "location": "Suzuka, Japan", "length_km": 5.807, "turns": 18, "drs_zones": 1, "lap_record": "1:30.983 (Lewis Hamilton, 2019)"},
+    {"round": 5, "name": "Shanghai International Circuit", "gp": "Chinese Grand Prix", "location": "Shanghai, China", "length_km": 5.451, "turns": 16, "drs_zones": 2, "lap_record": "1:32.238 (Michael Schumacher, 2004)"},
+    {"round": 6, "name": "Miami International Autodrome", "gp": "Miami Grand Prix", "location": "Miami Gardens, USA", "length_km": 5.412, "turns": 19, "drs_zones": 3, "lap_record": "1:29.708 (Max Verstappen, 2023)"},
+    {"round": 7, "name": "Autodromo Enzo e Dino Ferrari", "gp": "Emilia Romagna Grand Prix", "location": "Imola, Italy", "length_km": 4.909, "turns": 19, "drs_zones": 1, "lap_record": "1:15.484 (Lewis Hamilton, 2020)"},
+    {"round": 8, "name": "Circuit de Monaco", "gp": "Monaco Grand Prix", "location": "Monte Carlo, Monaco", "length_km": 3.337, "turns": 19, "drs_zones": 1, "lap_record": "1:12.909 (Lewis Hamilton, 2021)"},
+    {"round": 9, "name": "Circuit Gilles Villeneuve", "gp": "Canadian Grand Prix", "location": "Montreal, Canada", "length_km": 4.361, "turns": 14, "drs_zones": 3, "lap_record": "1:13.078 (Valtteri Bottas, 2019)"},
+    {"round": 10, "name": "Circuit de Barcelona-Catalunya", "gp": "Spanish Grand Prix", "location": "Barcelona, Spain", "length_km": 4.657, "turns": 14, "drs_zones": 2, "lap_record": "1:16.330 (Max Verstappen, 2023)"},
+    {"round": 11, "name": "Red Bull Ring", "gp": "Austrian Grand Prix", "location": "Spielberg, Austria", "length_km": 4.318, "turns": 10, "drs_zones": 3, "lap_record": "1:05.619 (Carlos Sainz, 2020)"},
+    {"round": 12, "name": "Silverstone Circuit", "gp": "British Grand Prix", "location": "Silverstone, United Kingdom", "length_km": 5.891, "turns": 18, "drs_zones": 2, "lap_record": "1:27.097 (Max Verstappen, 2020)"},
+    {"round": 13, "name": "Hungaroring", "gp": "Hungarian Grand Prix", "location": "Budapest, Hungary", "length_km": 4.381, "turns": 14, "drs_zones": 2, "lap_record": "1:16.627 (Lewis Hamilton, 2020)"},
+    {"round": 14, "name": "Circuit de Spa-Francorchamps", "gp": "Belgian Grand Prix", "location": "Stavelot, Belgium", "length_km": 7.004, "turns": 19, "drs_zones": 2, "lap_record": "1:44.701 (Sergio Perez, 2024)"},
+    {"round": 15, "name": "Circuit Zandvoort", "gp": "Dutch Grand Prix", "location": "Zandvoort, Netherlands", "length_km": 4.259, "turns": 14, "drs_zones": 2, "lap_record": "1:11.097 (Lewis Hamilton, 2021)"},
+    {"round": 16, "name": "Autodromo Nazionale Monza", "gp": "Italian Grand Prix", "location": "Monza, Italy", "length_km": 5.793, "turns": 11, "drs_zones": 2, "lap_record": "1:21.046 (Rubens Barrichello, 2004)"},
+    {"round": 17, "name": "Baku City Circuit", "gp": "Azerbaijan Grand Prix", "location": "Baku, Azerbaijan", "length_km": 6.003, "turns": 20, "drs_zones": 2, "lap_record": "1:43.009 (Charles Leclerc, 2019)"},
+    {"round": 18, "name": "Marina Bay Street Circuit", "gp": "Singapore Grand Prix", "location": "Singapore", "length_km": 4.940, "turns": 19, "drs_zones": 4, "lap_record": "1:34.486 (Daniel Ricciardo, 2024)"},
+    {"round": 19, "name": "Circuit of the Americas", "gp": "United States Grand Prix", "location": "Austin, USA", "length_km": 5.513, "turns": 20, "drs_zones": 2, "lap_record": "1:36.169 (Charles Leclerc, 2019)"},
+    {"round": 20, "name": "Autodromo Hermanos Rodriguez", "gp": "Mexico City Grand Prix", "location": "Mexico City, Mexico", "length_km": 4.304, "turns": 17, "drs_zones": 3, "lap_record": "1:17.774 (Valtteri Bottas, 2021)"},
+    {"round": 21, "name": "Autodromo Jose Carlos Pace (Interlagos)", "gp": "Sao Paulo Grand Prix", "location": "Sao Paulo, Brazil", "length_km": 4.309, "turns": 15, "drs_zones": 2, "lap_record": "1:10.540 (Valtteri Bottas, 2018)"},
+    {"round": 22, "name": "Las Vegas Strip Circuit", "gp": "Las Vegas Grand Prix", "location": "Las Vegas, USA", "length_km": 6.201, "turns": 17, "drs_zones": 2, "lap_record": "1:34.876 (Lando Norris, 2024)"},
+    {"round": 23, "name": "Lusail International Circuit", "gp": "Qatar Grand Prix", "location": "Lusail, Qatar", "length_km": 5.419, "turns": 16, "drs_zones": 1, "lap_record": "1:22.384 (Lando Norris, 2024)"},
+    {"round": 24, "name": "Yas Marina Circuit", "gp": "Abu Dhabi Grand Prix", "location": "Abu Dhabi, UAE", "length_km": 5.281, "turns": 16, "drs_zones": 2, "lap_record": "1:25.637 (Kevin Magnussen, 2024)"}
+  ]
+}

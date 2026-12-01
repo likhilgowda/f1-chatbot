@@ -1,0 +1,38 @@
+# Environment variables & secrets (NEVER commit .env)
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# FastF1 local cache & chat history runtime data
+data/cache/
+data/chats.json
+*.ff1pkl
+*.sqlite
+*.db
+
+# Frontend Node / Vite
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+
+# Vercel local CLI files
+.vercel/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

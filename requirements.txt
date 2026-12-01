@@ -1,0 +1,7 @@
+fastf1
+fastapi
+uvicorn
+pandas
+numpy
+python-dotenv
+google-generativeai
